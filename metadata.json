@@ -1,0 +1,5 @@
+{
+  "name": "Manga Translator",
+  "description": "An AI-powered tool to extract and translate text from manga and images into structured JSON data.",
+  "requestFramePermissions": []
+}
